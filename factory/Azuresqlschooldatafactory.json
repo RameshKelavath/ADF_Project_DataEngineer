@@ -1,0 +1,15 @@
+{
+	"name": "Azuresqlschooldatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "westus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "343af11a-4c1a-45c1-b380-5fca30ea1f7a",
+		"tenantId": "b79d0183-7294-448b-ae86-abe6bb755b5b"
+	}
+}
